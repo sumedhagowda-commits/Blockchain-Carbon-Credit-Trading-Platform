@@ -1,0 +1,15 @@
+{
+  "projectId": "PROJECT-001",
+  "projectName": "Solar Energy Project",
+  "projectType": "Renewable Energy",
+  "country": "India",
+  "location": "Simulated Location",
+  "vintageYear": 2026,
+  "co2eQuantity": 10,
+  "unit": "tCO2e",
+  "methodology": "Simulated Renewable Energy Methodology",
+  "verificationStatus": "SIMULATED - NOT OFFICIALLY VERIFIED",
+  "documentHash": "QmSimulatedProject001",
+  "description": "Educational project metadata used to demonstrate blockchain-based carbon credit management.",
+  "note": "This project does not represent an officially verified carbon project or legally recognized carbon credit."
+}
